@@ -12,7 +12,6 @@ FISE keeps the vision-language model frozen. At each decoding step, the Benefit-
 | `fise_generation/` | Token-level decoding, gate training, and threshold calibration |
 | `scripts/fise_generation_workflow.py` | Train the reviser, collect paired continuations, and train the gate |
 | `scripts/generate_fise_tokens.py` | Run baseline, always-on, or gated generation |
-| `tests/` | CPU tests for decoding and training. Generation also reads `test_fise_generation.py` to record its file hash. |
 
 ## Usage
 
