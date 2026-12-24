@@ -8,15 +8,15 @@ FISE keeps the vision-language model frozen. At each decoding step, the Benefit-
 
 | Path | Purpose |
 | --- | --- |
+| `fise_core/` | Reviser, frequency features, and attention hooks |
 | `fise_generation/` | Token-level decoding, gate training, and threshold calibration |
-| `ablation7b_20261106/source/freq_hire/` | Reviser, frequency features, and attention hooks |
 | `scripts/fise_generation_workflow.py` | Train the reviser, collect paired continuations, and train the gate |
 | `scripts/generate_fise_tokens.py` | Run baseline, always-on, or gated generation |
 | `tests/` | CPU tests for decoding and training. Generation also reads `test_fise_generation.py` to record its file hash. |
 
 ## Usage
 
-This implementation supports LLaVA-v1.5-7B with Transformers 4.37.x and single-image greedy decoding. It looks for the LLaVA source in `../HIRE-main/` by default. Model weights, FISE checkpoints, and datasets are supplied separately.
+FISE supports single-image greedy decoding with LLaVA-v1.5-7B and Transformers 4.37.x. Make the `llava` package available in your Python environment or pass `--llava-source /path/to/LLaVA` to the generation script. Model weights, FISE checkpoints, and datasets are supplied separately.
 
 From the repository root, run these commands to see the training and generation options.
 
